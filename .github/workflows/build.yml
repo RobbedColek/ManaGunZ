@@ -1,7 +1,12 @@
 name: release
 
 on:
-  workflow_dispatch
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag"
+        required: true
+        type: string
 
 jobs:
   build:
@@ -9,27 +14,40 @@ jobs:
     container:
       image: debian:bullseye
     defaults:
-        run:
-          shell: bash
+      run:
+        shell: bash
+    env:
+      RELEASE_TAG: ${{ inputs.release_tag }}
     steps:
     - uses: actions/checkout@v5
+
     - name: Install build dependencies
       run: ./.github/scripts/req.sh
+
     - name: Build packages
       run: |
         wget -q --no-check-certificate https://github.com/MiscPS3/NixSDK/releases/download/2023.09.17/bullseye-sdk.tar.gz -O psdk.tar.gz
         tar -C /usr/local/ -xzf psdk.tar.gz
         . ./.github/scripts/env.sh
-        export C_DATE=$(date +'%m/%d/%Y')
-        export C_SHA=${GITHUB_SHA:0:5}
-        make pkg && export FILEMANAGER=1 && make pkg
+        make pkg
+        export FILEMANAGER=1
+        make pkg
+
+    - name: Rename packages to include tag
+      run: |
+        shopt -s nullglob
+        for f in ./*.pkg; do
+          base="${f%.pkg}"
+          mv "$f" "${base}-${RELEASE_TAG}.pkg"
+        done
+
     - name: Create release
       uses: softprops/action-gh-release@v2
       with:
-        name: "Automatic Release  ${{ vars.C_DATE }}"
+        name: "Automatic Release ${{ inputs.release_tag }}"
         body: "Includes latest changes to the repository, not thoroughly tested."
-        tag_name: "v${{ vars.C_SHA }}"
+        tag_name: ${{ inputs.release_tag }}
         files: |
-          ./ManaGunZ*.pkg
-          ./FileManager*.pkg
+          ./ManaGunZ*-${{ inputs.release_tag }}.pkg
+          ./FileManager*-${{ inputs.release_tag }}.pkg
         prerelease: true
