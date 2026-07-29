@@ -380,7 +380,7 @@ STR_DUMP_3DUMP_DESC           {Diese Datei wird benötigt um einen Dump einer Bl
 STR_SYSTEM_TOOLS              {Systemwerkzeuge}
 STR_DECRYPT_NPDATA            {Decrypt edat/sdat}
 STR_REDUMP_LOG                {Generate GetKey dump}
-STR_REDUMP_LOG_DESC           {Generiert benötigte Dateien für redump.org.}
+STR_REDUMP_LOG_DESC           {Generiert benötigte Dateien für redump.info.}
 STR_DUMP_OPTION               {Blu-Ray Dumper}
 STR_IGNORE_ERR                {Fehler ignorieren}
 STR_IGNORE_ERR_DESC           {Fehler beim Lesen während des Blu-Ray-Dumpprozesses werden ignoriert.}

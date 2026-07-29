@@ -379,7 +379,7 @@ STR_DUMP_3DUMP_DESC           {It's the needed file to dump a Blu-Ray with 3k3y 
 STR_SYSTEM_TOOLS              {System tools}
 STR_DECRYPT_NPDATA            {Decrypt edat/sdat}
 STR_REDUMP_LOG                {Generate GetKey dump}
-STR_REDUMP_LOG_DESC           {Generate files required for redump.org submissions.}
+STR_REDUMP_LOG_DESC           {Generate files required for redump.info submissions.}
 STR_DUMP_OPTION               {Blu-Ray dumper}
 STR_IGNORE_ERR                {Ignore errors}
 STR_IGNORE_ERR_DESC           {It ignores reading errors during the Blu-Ray dumping process.}

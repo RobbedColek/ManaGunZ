@@ -381,7 +381,7 @@ STR_DUMP_ERK_DESC             {Bu sisteminizi şifrelemek için ana anahtardır.
 STR_DUMP_3DUMP_DESC           {3k3y IsoTools ile Blu-Ray'ı boşaltmak için gerekli dosyadır. Yol: dev_hdd0/tmp/3Dump.bin}
 STR_DECRYPT_NPDATA            {Decrypt edat/sdat}
 STR_REDUMP_LOG                {GetKey dökümünü oluşturun}
-STR_REDUMP_LOG_DESC           {Redump.org gönderimleri için gerekli dosyaları oluşturun.}
+STR_REDUMP_LOG_DESC           {Redump.info gönderimleri için gerekli dosyaları oluşturun.}
 STR_DUMP_OPTION               {Blu-Ray Damper}
 STR_IGNORE_ERR                {Ignore hataları}
 STR_IGNORE_ERR_DESC           {Blu-Ray döküm işlemi sırasında okuma hatalarını görmezden gelir.}

@@ -379,7 +379,7 @@ STR_DUMP_3DUMP_DESC           {这是3k3y IsoTools提取蓝光所需要的文件
 STR_SYSTEM_TOOLS              {系统工具}
 STR_DECRYPT_NPDATA            {解密edat/sdat}
 STR_REDUMP_LOG                {生成GetKey}
-STR_REDUMP_LOG_DESC           {生成提交到redump.org所需的文件.}
+STR_REDUMP_LOG_DESC           {生成提交到redump.info所需的文件.}
 STR_DUMP_OPTION               {蓝光提取器}
 STR_IGNORE_ERR                {忽略错误}
 STR_IGNORE_ERR_DESC           {将在蓝光提取过程中忽略读取错误.}

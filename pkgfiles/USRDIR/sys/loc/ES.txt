@@ -379,7 +379,7 @@ STR_DUMP_3DUMP_DESC           {Extrae el "3Dump.bin" (EID4+ERK) único de tu PS3
 STR_SYSTEM_TOOLS              {Herramientas del sistema}
 STR_DECRYPT_NPDATA            {Desencriptar edat/sdat}
 STR_REDUMP_LOG                {Dump GetKey}
-STR_REDUMP_LOG_DESC           {Genera los archivos requeridos por la base de datos de redump.org.}
+STR_REDUMP_LOG_DESC           {Genera los archivos requeridos por la base de datos de redump.info.}
 STR_DUMP_OPTION               {Blu-Ray dumper}
 STR_IGNORE_ERR                {Ignorar errores}
 STR_IGNORE_ERR_DESC           {Ignora errores de lectura durante el proceso de copia del Blu-Ray original.}

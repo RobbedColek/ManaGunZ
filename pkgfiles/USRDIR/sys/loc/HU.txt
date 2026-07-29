@@ -380,7 +380,7 @@ STR_DUMP_3DUMP_DESC           {Ez a szükséges fájl, hogy egy Blu-Ray 3k3y Iso
 STR_SYSTEM_TOOLS              {Rendszereszközök}
 STR_DECRYPT_NPDATA            {Decrypt edat/sdat}
 STR_REDUMP_LOG                {Generáció GetKey dump}
-STR_REDUMP_LOG_DESC           {A Redump.org beadványokhoz szükséges fájlok generálása.}
+STR_REDUMP_LOG_DESC           {A Redump.info beadványokhoz szükséges fájlok generálása.}
 STR_DUMP_OPTION               {Blu-Ray dumper}
 STR_IGNORE_ERR                {Ignore hibák}
 STR_IGNORE_ERR_DESC           {Nem hagyja figyelmen kívül a hibákat a Blu-Ray dömping folyamat során.}

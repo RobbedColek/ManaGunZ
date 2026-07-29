@@ -381,7 +381,7 @@ STR_DUMP_ERK_DESC             {이것은 시스템을 해독하는 주요 열쇠
 STR_DUMP_3DUMP_DESC           {3k3y IsoTools로 Blu-Ray를 덤프하는 데 필요한 파일입니다. 경로: dev_hdd0/tmp/3Dump.bin}
 STR_DECRYPT_NPDATA            {해독 edat/sdat}
 STR_REDUMP_LOG                {GetKey 덤프 생성}
-STR_REDUMP_LOG_DESC           {redump.org 제출에 필요한 파일 생성.}
+STR_REDUMP_LOG_DESC           {redump.info 제출에 필요한 파일 생성.}
 STR_DUMP_OPTION               {블루 레이 덤프}
 STR_IGNORE_ERR                {Ignore 오류}
 STR_IGNORE_ERR_DESC           {Blu-Ray Dumping 공정에서 읽기 오류를 무시합니다.}

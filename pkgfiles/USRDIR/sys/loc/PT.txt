@@ -381,7 +381,7 @@ STR_DUMP_ERK_DESC             {Esta é a chave principal para descriptografar se
 STR_DUMP_3DUMP_DESC           {É o arquivo necessário para despejar um Blu-Ray com 3k3y IsoTools. Caminho: dev_hdd0/tmp/3Dump.bin}
 STR_DECRYPT_NPDATA            {Criptografar edat/sdat}
 STR_REDUMP_LOG                {Gerar GetKey dump}
-STR_REDUMP_LOG_DESC           {Gerar arquivos necessários para envios redump.org.}
+STR_REDUMP_LOG_DESC           {Gerar arquivos necessários para envios redump.info.}
 STR_DUMP_OPTION               {dumper Blu-Ray}
 STR_IGNORE_ERR                {Ignorar erros}
 STR_IGNORE_ERR_DESC           {Ele ignora erros de leitura durante o processo de dumping Blu-Ray.}

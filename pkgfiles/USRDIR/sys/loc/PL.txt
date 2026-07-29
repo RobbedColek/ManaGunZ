@@ -382,7 +382,7 @@ STR_DUMP_ERK_DESC             {To jest „główny” klucz do odszyfrowania two
 STR_DUMP_3DUMP_DESC           {Jest to plik potrzebny aby zrzucić Blu-Ray z 3k3y IsoTools. Path: dev_hdd0/tmp/3Dump.bin}
 STR_DECRYPT_NPDATA            {Odszyfrowanedat/sdat}
 STR_REDUMP_LOG                {Generuj zrzut GetKey}
-STR_REDUMP_LOG_DESC           {Wygeneruj pliki wymagane do przesłania redump.org.}
+STR_REDUMP_LOG_DESC           {Wygeneruj pliki wymagane do przesłania redump.info.}
 STR_DUMP_OPTION               {Blu-Ray dumper}
 STR_IGNORE_ERR                {Ignoruj błędy}
 STR_IGNORE_ERR_DESC           {Ignoruje błędy odczytu podczas procesu zrzucania Blu-Ray.}

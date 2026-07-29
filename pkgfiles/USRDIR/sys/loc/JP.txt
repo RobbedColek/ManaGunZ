@@ -380,7 +380,7 @@ STR_DUMP_3DUMP_DESC           {3k3y IsoToolsを使ってBlu-ray Disc™をダン
 STR_SYSTEM_TOOLS              {本体ツール}
 STR_DECRYPT_NPDATA            {edat/sdatを復号化}
 STR_REDUMP_LOG                {GetKeyダンプを生成する}
-STR_REDUMP_LOG_DESC           {redump.orgの投稿に必要なファイルを生成します。}
+STR_REDUMP_LOG_DESC           {redump.infoの投稿に必要なファイルを生成します。}
 STR_DUMP_OPTION               {Blu-ray Disc™ダンプの設定}
 STR_IGNORE_ERR                {エラーを無視する}
 STR_IGNORE_ERR_DESC           {Blu-ray Disc™のダンプ中にエラーを無視します。}

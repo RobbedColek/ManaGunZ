@@ -381,7 +381,7 @@ STR_DUMP_3DUMP_DESC           {Это необходимый файл для с�
 STR_SYSTEM_TOOLS              {Системные инструменты}
 STR_DECRYPT_NPDATA            {Дешифровать edat/sdat}
 STR_REDUMP_LOG                {Генерировать GetKey самосвал}
-STR_REDUMP_LOG_DESC           {Создание файлов, необходимых для подачи redump.org.}
+STR_REDUMP_LOG_DESC           {Создание файлов, необходимых для подачи redump.info.}
 STR_DUMP_OPTION               {Blu-Ray самосвал}
 STR_IGNORE_ERR                {Игнорировать ошибки}
 STR_IGNORE_ERR_DESC           {Он игнорирует ошибки чтения во время процесса свалки Blu-Ray.}
